@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SDN Sumber Waru 2 - Pamekasan | Futuristic School</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,400;0,700;0,800;1,800&display=swap" rel="stylesheet">
+    
+    <style>
+        body { font-family: 'Plus Jakarta Sans', sans-serif; }
+        .futuristic-gradient {
+            background: linear-gradient(135deg, #000000 0%, #064e3b 100%);
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(16, 185, 129, 0.2);
+        }
+        @keyframes bounce-short {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-10px); }
+        }
+        .animate-bounce-short { animation: bounce-short 0.5s ease-out; }
+    </style>
+</head>
+<body class="bg-white text-gray-900 overflow-x-hidden">
+
+    <nav class="sticky top-0 z-50 bg-black/95 text-white p-3 border-b border-emerald-500 backdrop-blur-md">
+        <div class="container mx-auto flex justify-between items-center">
+            <div class="flex items-center space-x-4">
+                <div class="relative">
+                    <div class="absolute inset-0 bg-emerald-500/30 rounded-full blur-lg"></div>
+                    <img src="logo.jpg" alt="Logo" class="relative w-12 h-12 md:w-14 md:h-14 object-contain">
+                </div>
+                <div>
+                    <h1 class="text-xl md:text-2xl font-black tracking-tighter leading-none">
+                        SDN <span class="text-emerald-400">SUMBER WARU 2</span>
+                    </h1>
+                    <p class="text-[10px] uppercase tracking-[0.2em] text-gray-400 hidden md:block">Cerdas, Terampil, dan Berbakti</p>
+                </div>
+            </div>
+            <div class="hidden md:flex space-x-8 text-xs uppercase tracking-widest font-bold">
+                <a href="#" class="hover:text-emerald-400 transition-all border-b-2 border-transparent hover:border-emerald-400 py-1">Beranda</a>
+                <a href="#visi" class="hover:text-emerald-400 transition-all border-b-2 border-transparent hover:border-emerald-400 py-1">Visi</a>
+                <a href="#cek-lulus" class="hover:text-emerald-400 transition-all border-b-2 border-transparent hover:border-emerald-400 py-1">Pengumuman</a>
+                <a href="#ppdb" class="bg-emerald-500 text-black px-4 py-2 rounded-full hover:bg-white transition">Daftar Sekarang</a>
+            </div>
+        </div>
+    </nav>
+
+    <section class="relative h-[90vh] flex items-center justify-center overflow-hidden">
+        <div class="absolute inset-0 futuristic-gradient"></div>
+        <div class="container mx-auto text-center relative z-10 px-4">
+            <h2 class="text-6xl md:text-8xl font-black text-white mb-4 italic tracking-tighter leading-none animate-pulse">
+                MENCETAK <br> <span class="text-emerald-400 underline">GENIUS</span> LOKAL.
+            </h2>
+            <p class="text-gray-300 text-xl max-w-2xl mx-auto mb-8">Bekerja sama membangun fondasi digital dari Pamekasan untuk masa depan dunia.</p>
+            <div class="flex flex-wrap justify-center gap-4">
+                <a href="#ppdb" class="px-8 py-3 bg-white text-black font-bold rounded-sm hover:bg-emerald-400 transition uppercase">Mulai Pendaftaran</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="visi" class="py-24 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-col md:flex-row gap-16 items-start">
+                <div class="md:w-1/2 sticky top-24">
+                    <h2 class="text-sm uppercase tracking-[0.5em] text-emerald-600 font-black mb-4 italic">The Vision</h2>
+                    <h3 class="text-5xl md:text-6xl font-black leading-tight italic">CERDAS, <span class="text-emerald-500">TERAMPIL</span>, & BERBAKTI.</h3>
+                    <p class="mt-6 text-gray-500">Menjadi lembaga pendidikan dasar yang unggul dalam teknologi dan karakter di Kabupaten Pamekasan.</p>
+                </div>
+                <div class="md:w-1/2 space-y-6">
+                    <div class="p-8 bg-black text-white rounded-3xl border border-emerald-500/20">
+                        <p class="text-lg"><span class="text-emerald-400 font-bold mr-4">01.</span> Menyelenggarakan pendidikan berbasis IT.</p>
+                    </div>
+                    <div class="p-8 bg-gray-50 rounded-3xl border border-emerald-100">
+                        <p class="text-lg"><span class="text-emerald-600 font-bold mr-4">02.</span> Mengembangkan bakat inovatif & kreatif.</p>
+                    </div>
+                    <div class="p-8 bg-gray-50 rounded-3xl border border-emerald-100">
+                        <p class="text-lg"><span class="text-emerald-600 font-bold mr-4">03.</span> Membentuk kepribadian berakhlak mulia.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-24 bg-black text-white">
+        <div class="container mx-auto px-4 text-center mb-12">
+            <h3 class="text-4xl font-black italic">TENAGA <span class="text-emerald-400">PENDIDIK.</span></h3>
+        </div>
+        <div class="container mx-auto px-4 grid grid-cols-2 md:grid-cols-4 gap-6">
+            <div class="group relative overflow-hidden rounded-2xl aspect-[3/4]">
+                <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=400" class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition duration-500">
+                <div class="absolute bottom-0 p-4 w-full bg-gradient-to-t from-black text-left">
+                    <p class="text-emerald-400 text-[10px] font-bold">KEPALA SEKOLAH</p>
+                    <h4 class="font-bold text-sm">Nama Kepala Sekolah</h4>
+                </div>
+            </div>
+            <div class="group relative overflow-hidden rounded-2xl aspect-[3/4]">
+                <img src="https://images.unsplash.com/photo-1580894732444-8ecded7900cd?w=400" class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition duration-500">
+                <div class="absolute bottom-0 p-4 w-full bg-gradient-to-t from-black text-left">
+                    <p class="text-emerald-400 text-[10px] font-bold">GURU IT</p>
+                    <h4 class="font-bold text-sm">Nama Guru</h4>
+                </div>
+            </div>
+            <div class="group relative overflow-hidden rounded-2xl aspect-[3/4]">
+                <img src="https://images.unsplash.com/photo-1544168190-79c17527004f?w=400" class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition duration-500">
+                <div class="absolute bottom-0 p-4 w-full bg-gradient-to-t from-black text-left">
+                    <p class="text-emerald-400 text-[10px] font-bold">GURU KELAS</p>
+                    <h4 class="font-bold text-sm">Nama Guru</h4>
+                </div>
+            </div>
+            <div class="group relative overflow-hidden rounded-2xl aspect-[3/4]">
+                <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=400" class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition duration-500">
+                <div class="absolute bottom-0 p-4 w-full bg-gradient-to-t from-black text-left">
+                    <p class="text-emerald-400 text-[10px] font-bold">GURU KELAS</p>
+                    <h4 class="font-bold text-sm">Nama Guru</h4>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="cek-lulus" class="py-20 bg-emerald-50">
+        <div class="container mx-auto px-4 text-center">
+            <h2 class="text-3xl font-black mb-8 italic uppercase">Portal <span class="text-emerald-600">Hasil Seleksi</span></h2>
+            <div class="max-w-xl mx-auto flex flex-col md:flex-row gap-2 bg-white p-2 rounded-2xl shadow-xl">
+                <input type="text" id="inputNik" placeholder="Masukkan NIK Siswa..." class="flex-1 px-6 py-4 outline-none font-bold uppercase">
+                <button onclick="cekStatus()" class="bg-black text-emerald-400 px-8 py-4 rounded-xl font-black">CEK STATUS</button>
+            </div>
+            <div id="hasilCek" class="mt-8 hidden animate-bounce-short">
+                <div id="cardHasil" class="p-8 rounded-3xl border-2 shadow-2xl inline-block min-w-[300px]">
+                    <div id="iconHasil" class="text-5xl mb-4"></div>
+                    <h4 id="namaSiswa" class="text-xl font-bold"></h4>
+                    <p id="pesanHasil" class="opacity-80"></p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="ppdb" class="py-24 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="max-w-4xl mx-auto bg-black rounded-3xl overflow-hidden shadow-2xl flex flex-col md:flex-row border border-emerald-500/30">
+                <div class="md:w-1/3 bg-emerald-500 p-10 text-black">
+                    <h3 class="text-3xl font-black leading-tight mb-4 uppercase">PPDB DIGITAL 2026</h3>
+                    <p class="text-sm">Silakan isi formulir dengan data yang valid.</p>
+                </div>
+                <div class="md:w-2/3 p-10 bg-[#0a0a0a] text-white">
+                    <form class="space-y-6">
+                        <input type="text" placeholder="Nama Lengkap" class="w-full bg-transparent border-b border-gray-700 py-2 outline-none focus:border-emerald-400">
+                        <input type="text" placeholder="NIK / NISN" class="w-full bg-transparent border-b border-gray-700 py-2 outline-none focus:border-emerald-400">
+                        <button class="w-full bg-emerald-500 text-black font-black py-4 rounded-xl">SUBMIT DATA</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-20 bg-gray-50">
+        <div class="container mx-auto px-4 flex flex-col md:flex-row gap-10 items-center">
+            <div class="md:w-1/3">
+                <h3 class="text-3xl font-black italic mb-4">LOKASI KAMI.</h3>
+                <p class="text-gray-600 mb-2 font-bold uppercase tracking-widest text-emerald-600">XGRP+34 Sumber Waru</p>
+                <p class="text-gray-500">Kabupaten Pamekasan, Jawa Timur</p>
+            </div>
+            <div class="md:w-2/3 w-full p-2 bg-black rounded-3xl border border-emerald-500/20">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15842.123!2d113.5678!3d-6.9890!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2dd9d50!2sWaru%2C%20Pamekasan!5e0!3m2!1sid!2sid!4v123456789" class="w-full h-80 rounded-2xl grayscale" allowfullscreen=""></iframe>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-black text-gray-500 py-10 border-t border-emerald-900 text-center">
+        <p>© 2026 SDN SUMBER WARU 2 PAMEKASAN. FUTURISTIC ACADEMY.</p>
+    </footer>
+
+    <a href="https://wa.me/6287752408574" target="_blank" class="fixed bottom-6 right-6 z-50">
+        <div class="relative bg-emerald-500 text-black w-14 h-14 rounded-full flex items-center justify-center shadow-xl animate-bounce">
+            <i class="fab fa-whatsapp text-2xl"></i>
+        </div>
+    </a>
+
+    <script>
+        function cekStatus() {
+            const nik = document.getElementById('inputNik').value;
+            const resDiv = document.getElementById('hasilCek');
+            const card = document.getElementById('cardHasil');
+            const icon = document.getElementById('iconHasil');
+            const nama = document.getElementById('namaSiswa');
+            const pesan = document.getElementById('pesanHasil');
+
+            resDiv.classList.remove('hidden');
+            if(nik === "123") {
+                card.className = "p-8 rounded-3xl border-2 bg-black text-white border-emerald-500 inline-block";
+                icon.innerHTML = "🏆"; nama.innerText = "SELAMAT, ANANDA!"; pesan.innerText = "Anda dinyatakan LULUS seleksi.";
+            } else {
+                card.className = "p-8 rounded-3xl border-2 bg-white text-gray-800 border-red-500 inline-block";
+                icon.innerHTML = "⏳"; nama.innerText = "MAAF"; pesan.innerText = "Data tidak ditemukan.";
+            }
+        }
+    </script>
+</body>
+</html>
